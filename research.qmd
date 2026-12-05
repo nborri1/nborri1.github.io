@@ -21,52 +21,58 @@ My papers are listed below.
 
 ### Working Papers
 
-1. [The Cross-Section of Stock Returns and AI Exposure](https://arxiv.org/abs/2606.30583)<br>
+1. [The Rise of Agents and the Labor Market](https://arxiv.org/abs/2611.27210)<br>
+   with Anton Cheremukhin, Yukun Liu and Aleh Tsyvinski. November 2026. [arXiv](https://arxiv.org/abs/2611.27210) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7730879). Media coverage: [Pretrained Podcast](https://www.youtube.com/watch?v=9vAfr20PYRQ).
+   <details class="abstract"><summary>Abstract</summary>
+   <p>The paper links about two quadrillion tokens of observed AI use on OpenRouter to 34.8 million U.S. job postings from Lightcast. The authors estimate firms' exposure to AI agents by measuring how stock returns move with weekly agentic token use. A one-standard-deviation increase in exposure predicts 2.11 percent lower growth in postings over six months and 3.20 percent lower growth over nine months. After the release of Claude Code 2.0, firms with greater pre-release exposure also saw slower posting growth, concentrated in non-senior roles. Exposure to AI use overall has no statistically significant association with posting growth once the analysis accounts for exposure to agents.</p>
+   </details>
+
+2. [The Cross-Section of Stock Returns and AI Exposure](https://arxiv.org/abs/2606.30583)<br>
    with Yukun Liu and Aleh Tsyvinski. NBER Working Paper \#35451, June 2026. [NBER](https://www.nber.org/papers/w35451) [arXiv](https://arxiv.org/abs/2606.30583) [SSRN](https://ssrn.com/abstract=7108778). This paper was previously circulated under the title *AI Premium*. [VoxEU column](https://cepr.org/voxeu/columns/ai-premium). Media coverage: [Financial Times](https://ig.ft.com/ai-tokens/?syn-25a6b1a6=1), [Financial Times](https://www.ft.com/content/96d0a206-a37b-4166-b78d-b27ed24f7d57?syn-25a6b1a6=1), [New York Times](https://www.nytimes.com/2026/08/03/business/economy/ai-spending-tokenomics.html?unlocked_article_code=1.2lA.QtAw.QSudYIAL_AsY&smid=url-share), [NPR Planet Money](https://www.npr.org/sections/planet-money/2026/07/28/g-s1-135475/ai-tokens-could-become-the-kilowatt-hour-of-the-ai-age), and [Yale News](https://news.yale.edu/2026/07/13/analysis-380-trillion-ai-tokens-reveals-how-technology-transforming-financial-markets).
    <details class="abstract"><summary>Abstract</summary>
    <p>Using 380 trillion tokens of realized AI consumption across more than four hundred large language models from the licensed proprietary OpenRouter dataset covering approximately 2 percent of current global monthly AI token consumption, we analyze how AI affects firms, markets, and workers. Leveraging the unprecedented size, scope and granularity of this data, we construct the AI Factor from growth in tokens, dollars, and users, estimate firm-level AI Betas from stock return comovement, and characterize the AI Premium. First, we build a high-frequency AI factor and decompose it into salient components. Second, we show that firms whose returns covary more positively with the AI factor - high AI beta firms - earn higher subsequent returns, and the AI premium is large and heterogeneous. A value-weighted longshort strategy earns 64.1 basis points per week, and the premium is large for loadings on the intensive, frontier-oriented margin of AI consumption - closed-source models, paying and seasoned users, and long prompts - but not on casual or open-weight use. Third, the premium reaches beyond technology firms into consumer-facing and capital-heavy parts of the economy, but is absent in emerging markets, including China. Fourth, the AI exposure is more positive in nonroutine interactive work and more negative in analytical, scientific, and operations-control skills - an occupation one standard deviation higher in interaction-and-communication content has 0.36-standard-deviation higher market-implied AI exposure. Additionally, we provide early evidence of the rise of the agentic economy.</p>
    </details>
 
-2. [Trading Frictions in Dynamic Cap-and-Trade Markets](https://www.nber.org/papers/w35356)<br>
+3. [Trading Frictions in Dynamic Cap-and-Trade Markets](https://www.nber.org/papers/w35356)<br>
    with Yukun Liu, Aleh Tsyvinski and Xi Wu (Submitted). NBER Working Paper \#35356, June 2026. [arXiv](https://arxiv.org/abs/2606.03767) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4923646). This paper subsumes the earlier *Inefficiencies of Carbon Trading Markets* ([arXiv](https://arxiv.org/abs/2408.06497)).
    <details class="abstract"><summary>Abstract</summary>
    <p>We develop a dynamic stochastic model of markets with an externality and multiple trading frictions, and cap-and-trade as the leading application. Slow participation, limited intermediation, and heterogeneous information interact in equilibrium: agents choose costly market access, access determines residual compliance demand, intermediary constraints translate residual demand into a surrender-month premium, and the premium feeds back into access incentives. These interactions shape how effectively the market corrects the externality. We characterize access choices in closed form, prove that the equilibrium premium is unique, and show that endogenous access dampens the response to each friction in isolation, while the interaction of multiple frictions is non-additive and can amplify the price response. We quantify the model using 2.7 million EU ETS registry transactions and compliance records from 2005-2021. About 40% of operators do not trade annually, purchases concentrate in April when returns are systematically high, and operator flow predicts future returns.</p>
    </details>
 
-3. [Forward Selection Fama-MacBeth Regression with Higher-Order Asset Pricing Factors](https://www.nber.org/papers/w33663)<br>
+4. [Forward Selection Fama-MacBeth Regression with Higher-Order Asset Pricing Factors](https://www.nber.org/papers/w33663)<br>
    with Denis Chetverikov, Yukun Liu and Aleh Tsyvinski (R&R, RFS). NBER Working Paper \#33663, April 2025. [arXiv](https://arxiv.org/abs/2503.23501) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5181447)
    <details class="abstract"><summary>Abstract</summary>
    <p>We show that the higher-order terms and interactions of the common sparse linear factors are significantly priced in the cross-section of equity returns. A higher-order model with only a small number of selected higher-order terms from six widely used factors outperforms traditional benchmarks both in-sample and out-of-sample. It also substantially reduces the alphas of the extensive factor zoo, suggesting that the pricing power of many zoo factors is attributable to their exposure to higher-order terms of common linear factors. We identify and rank the most relevant higher-order terms by developing a forward selection Fama-MacBeth procedure.</p>
    </details>
 
-4. [One Factor to Bind the Cross-Section of Returns](https://www.nber.org/papers/w32365)<br>
+5. [One Factor to Bind the Cross-Section of Returns](https://www.nber.org/papers/w32365)<br>
    with Denis Chetverikov, Yukun Liu and Aleh Tsyvinski (R&R, JF). NBER Working Paper \#32365, April 2024. [arXiv](https://arxiv.org/abs/2404.08129) [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4791496)
    <details class="abstract"><summary>Abstract</summary>
    <p>We propose a new non-linear single-factor asset pricing model. Despite its parsimony, this model represents exactly any non-linear model with an arbitrary number of factors and loadings - a consequence of the Kolmogorov-Arnold representation theorem. It features only one pricing component, comprising a nonparametric link function of the time-dependent factor and factor loading that we jointly estimate with sieve-based estimators. Using 171 assets across major classes, our model delivers superior cross-sectional performance with a low-dimensional approximation of the link function. Most known finance and macro factors become insignificant controlling for our single-factor.</p>
    </details>
 
-5. [Crypto Risk Premia](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4154627)<br>
+6. [Crypto Risk Premia](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4154627)<br>
    with Daniele Massacci, Mirco Rubin and Dario Ruzzi. Featured in [Risk.net](https://www.risk.net/investing/7952951/the-closer-quants-look-the-less-diversifying-crypto-appears), August 5 2022.
 
-6. [The Economics of Non-fungible Tokens](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4052045)<br>
+7. [The Economics of Non-fungible Tokens](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4052045)<br>
    with Yukun Liu and Aleh Tsyvinski (Submitted). Media coverage: [Annual Report of the Council of Economic Advisers in the 2023 Economic Report of the President](https://www.govinfo.gov/content/pkg/ERP-2023/pdf/ERP-2023.pdf), [Financial Times, May 22 2022](https://www.ft.com/content/9789e069-9b08-4f60-9b7a-0f2a2005b1b4?syn-25a6b1a6=1), [Financial Times, May 13 2022](https://www.ft.com/content/de268ae5-8ee2-472e-a49b-243e63e7ef5c?syn-25a6b1a6=1), [Pour l'Eco](assets/policy-media/public-web/PLE43-30-31-DOS-AVIS-POURECO_JUNE2022.pdf), [Chainlink Research Reports](https://www.youtube.com/watch?v=sWJpFJdjJzc), and [Investor's Chronicle](https://www.investorschronicle.co.uk/content/307ce5a8-aacc-59fb-84bf-f3b395b47b7a).
 
-7. Redistributive Taxation with Skill Biased Technologies<br>
+8. Redistributive Taxation with Skill Biased Technologies<br>
    with Pietro Reichlin.
 
-8. [Crypto Premium, Higher-Order Moments and Tail Risk](http://ssrn.com/abstract=3889169)<br>
+9. [Crypto Premium, Higher-Order Moments and Tail Risk](http://ssrn.com/abstract=3889169)<br>
    with Paolo Santucci de Magistris. [Online Appendix](assets/research/Supplementary_Document_v1.pdf)
 
-9. [Wealth Taxes and Inequality](https://ssrn.com/abstract=3217067)<br>
-   with Pietro Reichlin. CEPR Discussion Paper No. 13067, July 2018. [Slides](assets/research/slides_wti_v0.pdf)
+10. [Wealth Taxes and Inequality](https://ssrn.com/abstract=3217067)<br>
+    with Pietro Reichlin. CEPR Discussion Paper No. 13067, July 2018. [Slides](assets/research/slides_wti_v0.pdf)
 
-10. [Limited Participation and Local Currency Sovereign Debt](http://ssrn.com/abstract=2978127)<br>
-   with Kirill Shakhnov.
+11. [Limited Participation and Local Currency Sovereign Debt](http://ssrn.com/abstract=2978127)<br>
+    with Kirill Shakhnov.
 
-11. [Sovereign Risk Premia](http://ssrn.com/abstract=1343746)<br>
+12. [Sovereign Risk Premia](http://ssrn.com/abstract=1343746)<br>
     with Adrien Verdelhan (R&R, RFS). Winner, WRDS Best Paper Award, EFM 2010; ABI Best Paper Award on Country Risk Assessment, 2010. [Data](http://web.mit.edu/adrienv/www/SovereignPortfolios.xls)
 
-12. Closed-End Funds and Aggregate Risk<br>
+13. Closed-End Funds and Aggregate Risk<br>
     with Adrien Verdelhan.
 
 ### Publications
